@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Zhang-2025-cerebrovoice: CerebroVoice: A Stereotactic EEG Dataset and Benchmark for Bilingual Brain-to-Speech Synthesis and Activity Detection",
-  "description": "CerebroVoice is a stereotactic EEG (sEEG) dataset recorded from two epilepsy patients during bilingual speech tasks, including Mandarin Chinese reading, English reading, and digit reading. It is distributed as preprocessed derivatives in three signal representations: low-frequency signal, high-gamma activity, and broadband signal. The dataset supports benchmarking of brain-to-speech synthesis and speech activity detection.",
-  "methods_description": "sEEG was recorded at 1000 Hz with a Nihon Kohden EEG-1200 system using platinum-iridium depth electrodes. Recordings lasted about 73 minutes for SUB1 (114 channels after filtering) and about 76 minutes for SUB2 (158 channels). Data were preprocessed into NPY derivatives (LFS, HGA, BBS) and converted to BIDS-iEEG format.",
+  "description": "CerebroVoice is a stereotactic EEG (sEEG) dataset recorded from two epilepsy patients during bilingual speech tasks, covering Mandarin Chinese reading, English reading, and digit reading. It is distributed as preprocessed derivatives (low-frequency signal, high-gamma activity, and a combined set holding the HGA channels followed by the LFS channels) and supports brain-to-speech synthesis and speech activity detection benchmarks. The data are converted to BIDS-iEEG format from the original Zenodo release, which is titled 'NeuroVox' (doi:10.5281/zenodo.13332808); the same data are described in the CerebroVoice paper.",
+  "methods_description": "Recordings were made with a Nihon Kohden EEG-1200 system at 1000 Hz using platinum-iridium depth electrodes. The distributed derivative features are provided at 200 Hz. Total durations were about 73 min (SUB1, 114 channels after filtering) and about 76 min (SUB2, 158 channels). Features are z-scored per 1.5 s trial, and trials are concatenated into runs.",
   "license": "CC BY 4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,10 +20,19 @@
       "term": "speech synthesis"
     },
     {
+      "term": "brain-computer interface"
+    },
+    {
       "term": "bilingual speech"
     },
     {
-      "term": "brain-computer interface"
+      "term": "high-gamma activity"
+    },
+    {
+      "term": "speech activity detection"
+    },
+    {
+      "term": "Mandarin Chinese"
     },
     {
       "term": "Epilepsy",
@@ -64,16 +73,16 @@
     "ieeg"
   ],
   "sizes": [
-    "1.87 GB (37 files)"
+    "1.87 GB (55 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
     ".md",
+    ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "06c49970996b92121b0e636c4f12fedc7cc76d2a8c2642572f72d04ad34dcbb4"
+  "source_hash": "e73df42613cbbd7013f77e77ebed3da3500443a2b6afe92e70dba93f55b02511"
 }
